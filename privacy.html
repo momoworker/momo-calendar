@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>개인정보처리방침 (Privacy Policy) — 모모 캘린더</title>
+  <style>
+:root {
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --text: #0f172a;
+  --muted: #475569;
+  --accent: #2563eb;
+  --accent-soft: #eff6ff;
+  --border: #e2e8f0;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: "Pretendard", "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+}
+header {
+  background: var(--card);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.nav {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.brand {
+  font-weight: 800;
+  font-size: 18px;
+  color: var(--text);
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.nav-links { display: flex; gap: 20px; font-size: 14px; }
+.nav-links a { color: var(--muted); text-decoration: none; font-weight: 600; }
+.nav-links a:hover, .nav-links a.active { color: var(--accent); }
+main { max-width: 920px; margin: 0 auto; padding: 48px 24px 72px; }
+.hero {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 40px 36px;
+  margin-bottom: 28px;
+}
+.badge {
+  display: inline-block;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+h1 { font-size: 30px; line-height: 1.25; margin-bottom: 12px; letter-spacing: -0.02em; }
+.subtitle { color: var(--muted); font-size: 16px; margin-bottom: 20px; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+  margin-bottom: 28px;
+}
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 24px;
+}
+.card h2 { font-size: 17px; margin-bottom: 8px; }
+.card p { font-size: 14px; color: var(--muted); }
+.doc-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 36px;
+}
+.doc-card h2 { font-size: 19px; margin: 28px 0 10px; }
+.doc-card h2:first-of-type { margin-top: 12px; }
+.doc-card p, .doc-card li { font-size: 14.5px; color: #334155; }
+.doc-card ul { padding-left: 20px; margin: 8px 0 14px; }
+.doc-card li { margin-bottom: 6px; }
+.notice {
+  background: var(--accent-soft);
+  border-left: 4px solid var(--accent);
+  padding: 14px 18px;
+  border-radius: 8px;
+  margin: 18px 0;
+  font-size: 14px;
+  color: #1e3a8a;
+}
+footer {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 24px;
+  border-top: 1px solid var(--border);
+  font-size: 13px;
+  color: var(--muted);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+}
+footer a { color: var(--muted); text-decoration: none; }
+footer a:hover { color: var(--accent); }
+</style>
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <a class="brand" href="./index.html">📅 모모 캘린더 (Momo Calendar)</a>
+      <div class="nav-links">
+        <a href="./index.html">소개 (Home)</a>
+        <a class="active" href="./privacy.html">개인정보처리방침 (Privacy Policy)</a>
+        <a href="./terms.html">이용약관 (Terms)</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <article class="doc-card">
+      <span class="badge">Last Updated: December 31, 2026</span>
+      <h1>개인정보처리방침 (Privacy Policy)</h1>
+      <p class="subtitle">모모 캘린더(Momo Calendar)는 사용자의 개인정보와 Google 캘린더 데이터를 안전하고 투명하게 보호합니다.</p>
+
+      <div class="notice">
+        <strong>Google API Services User Data Policy (Limited Use Disclosure):</strong><br />
+        Momo Calendar's use and transfer to any other app of information received from Google APIs will adhere to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>,
+        including the Limited Use requirements.
+      </div>
+
+      <h2>1. 수집 및 접근하는 데이터 (Data Accessed)</h2>
+      <p>모모 캘린더는 사용자가 직접 Google 캘린더 연동을 선택한 경우에만 Google OAuth 2.0을 통해 다음 범위에 접근합니다.</p>
+      <ul>
+        <li><code>https://www.googleapis.com/auth/calendar</code>: 사용자의 캘린더 목록 조회, 일정(제목, 날짜, 시간, 설명) 조회·생성·수정·삭제를 위한 양방향 동기화</li>
+      </ul>
+      <p>Google 캘린더를 연동하지 않고 로컬 전용 모드로 사용할 경우 어떠한 외부 계정 정보도 요청하지 않습니다.</p>
+
+      <h2>2. 데이터 이용 목적 (How We Use Your Data)</h2>
+      <ul>
+        <li>사용자의 Windows 바탕화면 달력에 본인의 Google 캘린더 일정을 표시하기 위해 사용합니다.</li>
+        <li>사용자가 바탕화면 달력에서 직접 일정을 추가·수정·이동·삭제할 때 해당 변경 사항을 Google 캘린더에 반영하기 위해 사용합니다.</li>
+        <li>이 외의 광고, 마케팅, 사용자 프로파일링, 제3자 판매 또는 AI/ML 모델 학습 목적으로 Google 사용자 데이터를 절대 사용하지 않습니다.</li>
+      </ul>
+
+      <h2>3. 데이터 저장 및 보안 (Data Storage &amp; Security)</h2>
+      <ul>
+        <li><strong>개발자 서버 미운영 (Local-Only Architecture):</strong> 모모 캘린더는 별도의 원격 서버나 데이터베이스를 운영하지 않으며, 개발자가 사용자의 일정이나 토큰을 열람·수집·전송받지 않습니다.</li>
+        <li><strong>로컬 저장:</strong> OAuth 액세스/리프레시 토큰 및 동기화된 일정 캐시는 오직 사용자 본인의 Windows PC 내부(앱 로컬 저장소)에만 저장되며, 모든 API 통신은 HTTPS(TLS) 암호화 채널을 통해 사용자 PC와 Google 서버 간에 직접 이루어집니다.</li>
+      </ul>
+
+      <h2>4. 제3자 제공 및 공유 (Data Sharing)</h2>
+      <p>모모 캘린더는 사용자의 Google 데이터나 개인정보를 어떠한 제3자에게도 공유, 전송, 판매 또는 공개하지 않습니다.</p>
+
+      <h2>5. 데이터 보유 기간 및 삭제 방법 (Data Retention &amp; Deletion)</h2>
+      <ul>
+        <li>사용자는 언제든지 앱 내 <strong>[설정 → 고급 → 연결 해제]</strong> 버튼을 클릭하여 PC에 저장된 OAuth 토큰과 동기화된 Google 캘린더 일정 캐시를 즉시 완전히 삭제할 수 있습니다.</li>
+        <li>또한 <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google 계정 권한 관리 페이지</a>에서 언제든지 모모 캘린더의 접근 권한을 철회할 수 있습니다.</li>
+        <li>앱을 제거하면 로컬 저장소의 모든 설정 및 캐시 데이터가 함께 정리됩니다.</li>
+      </ul>
+
+      <h2>6. 문의처 (Contact Information)</h2>
+      <p>개인정보처리방침 또는 데이터 삭제와 관련한 문의는 아래 이메일로 연락해 주시기 바랍니다.</p>
+      <ul>
+        <li>개발자: 모모 (Momo)</li>
+        <li>이메일: <a href="mailto:chulsung80@gmail.com">chulsung80@gmail.com</a></li>
+      </ul>
+    </article>
+  </main>
+
+  <footer>
+    <span>© 2026 모모 캘린더 (Momo Calendar)</span>
+    <div>
+      <a href="./index.html">홈 (Home)</a> ·
+      <a href="./terms.html">이용약관 (Terms of Service)</a>
+    </div>
+  </footer>
+</body>
+</html>
